@@ -1,0 +1,151 @@
+{
+  "autoAttackFeature.userEnabled": false,
+  "itemDebugTooltipsFeature.userEnabled": false,
+  "mainMapFeature.customPois": [
+    {
+      "name": "ghost3",
+      "color": "#ffffffff",
+      "icon": "flag",
+      "visibility": "default",
+      "location": {
+        "x": 324,
+        "y": 47,
+        "z": -2208
+      }
+    },
+    {
+      "name": "Loot Chest 3",
+      "color": "#ffffffff",
+      "icon": "chestT3",
+      "visibility": "default",
+      "location": {
+        "x": -533,
+        "y": 29,
+        "z": -1573
+      }
+    },
+    {
+      "name": "Loot Chest 3",
+      "color": "#ffffffff",
+      "icon": "chestT3",
+      "visibility": "default",
+      "location": {
+        "x": -403,
+        "y": 39,
+        "z": -1421
+      }
+    },
+    {
+      "name": "Loot Chest 4",
+      "color": "#ffffffff",
+      "icon": "chestT4",
+      "visibility": "default",
+      "location": {
+        "x": -426,
+        "y": 37,
+        "z": -1486
+      }
+    },
+    {
+      "name": "Loot Chest 3",
+      "color": "#ffffffff",
+      "icon": "chestT3",
+      "visibility": "default",
+      "location": {
+        "x": -346,
+        "y": 41,
+        "z": -1524
+      }
+    },
+    {
+      "name": "Loot Chest 3",
+      "color": "#ffffffff",
+      "icon": "chestT3",
+      "visibility": "default",
+      "location": {
+        "x": -588,
+        "y": 55,
+        "z": -1561
+      }
+    },
+    {
+      "name": "Loot Chest 3",
+      "color": "#ffffffff",
+      "icon": "chestT3",
+      "visibility": "default",
+      "location": {
+        "x": 208,
+        "y": 59,
+        "z": -1571
+      }
+    },
+    {
+      "name": "Loot Chest 4",
+      "color": "#ffffffff",
+      "icon": "chestT4",
+      "visibility": "default",
+      "location": {
+        "x": 139,
+        "y": 114,
+        "z": -1698
+      }
+    },
+    {
+      "name": "Loot Chest 4",
+      "color": "#ffffffff",
+      "icon": "chestT4",
+      "visibility": "default",
+      "location": {
+        "x": 277,
+        "y": 38,
+        "z": -1775
+      }
+    }
+  ],
+  "telemetryFeature.crashReports": "true",
+  "wynntils.upfixers": [
+    "custom_poi_visibility",
+    "customCommandKeybindSlashStart",
+    "gameBarOverlayMove",
+    "enumNaming",
+    "customPoiIconEnumBug",
+    "questBookToContentRenamedConfigs",
+    "mapToMainMapRenamedConfigs",
+    "overlayRestructuring",
+    "overlayConfigsIntegration",
+    "customBankQuickJumps",
+    "customBankQuickJumpsBankName",
+    "npcDialoguesRenamed",
+    "npcDialoguesOverlayConfigsMoved",
+    "towerAuraVignetteName",
+    "towerAuraVignetteAndOverlayMovedToCommonFeature",
+    "combatXpGainToXpGain",
+    "professionBadgesToLeaderboardBadges",
+    "tradeMarketAutoOpenChatToTradeMarketQuickSearch",
+    "sacredSurgeToHolyPower",
+    "universalBarOverlayColorToColorTemplate",
+    "wynntilsContentBookReplaceToShiftBehaviour",
+    "durabilityArcToDurabilityOverlay",
+    "mobTotemTimerOverlayFeatureToBonusTotemTimerOverlayFeature",
+    "itemHighlightFeatureCosmeticToStore",
+    "hideDamageLabelsToHideLabels",
+    "mythicFoundToValuableFound",
+    "mythicBlockerToChestBlocker"
+  ],
+  "overlayGroups": {
+    "infoBoxFeature.groupedOverlay.infoBoxOverlays.ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "customBarsOverlayFeature.groupedOverlay.customUniversalBarOverlays.ids": [],
+    "customBarsOverlayFeature.groupedOverlay.customHealthBarOverlays.ids": [],
+    "customBarsOverlayFeature.groupedOverlay.customManaBarOverlays.ids": [],
+    "customBarsOverlayFeature.groupedOverlay.customExperienceBarOverlays.ids": [],
+    "customBarsOverlayFeature.groupedOverlay.customBubbleBarOverlays.ids": []
+  }
+}
